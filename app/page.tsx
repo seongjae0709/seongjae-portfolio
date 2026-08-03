@@ -7,7 +7,7 @@ import {
   useScroll,
   useTransform,
 } from "framer-motion";
-import { ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowUpRight, ChevronDown, FileText, Sparkles } from "lucide-react";
 
 const galleryImages = [
   "https://motionsites.ai/assets/hero-space-voyage-preview-eECLH3Yc.gif",
@@ -38,26 +38,72 @@ const experiences = [
     number: "01",
     title: "Research",
     body: "XGBoost–SHAP 기반 고속도로 사고 심각도 분석, 교통정책과 공공자전거 이용 변화, 토지이용과 시간대별 OD 패턴까지 3건의 연구를 진행하고 있습니다.",
+    records: [
+      { meta: "APTE · 진행 중", title: "Freeway crash severity with XGBoost–SHAP", description: "고속도로 사고 심각도 영향요인을 XGBoost와 SHAP으로 분석합니다." },
+      { meta: "한국ITS학회 · 진행 중", title: "교통정책과 서울시 공공자전거 이용 변화", description: "중단 시계열 분석으로 통합 교통정책의 이용 변화 효과를 검증합니다." },
+      { meta: "Urban Mobility · 진행 중", title: "토지이용 특성과 시간대별 공공자전거 OD 패턴", description: "토지이용과 시간대가 공공자전거 이동 패턴에 미치는 관계를 분석합니다." },
+    ],
+    documents: ["연구 설계", "분석 코드 및 결과", "학회 제출 원고"],
+    sourceUrl: "https://app.notion.com/p/1b47bab417ca80d4a225c2b6a03229cd",
   },
   {
     number: "02",
     title: "Competition",
     body: "공공데이터·빅데이터·AI·ERP 아이디어 분야에서 5건의 공모전을 완료했고, 캠퍼스혁신파크 아이디어와 학습포트폴리오 공모전에서 수상했습니다.",
+    records: [
+      { meta: "2024.11 · 완료", title: "제1회 화성시 공공데이터분석 공모전", description: "공공데이터 분석 결과를 제출하고 발표평가까지 수행했습니다." },
+      { meta: "2024.11 · 완료", title: "제2회 지역사회 문제해결형 빅데이터·AI 활용 공모전", description: "지역사회 문제를 데이터와 AI로 해결하는 분석안을 제안했습니다." },
+      { meta: "2025.03–05 · 완료", title: "춘계통합학회 업무용 모바일 앱·ERP 아이디어 공모전", description: "업무 프로세스를 개선하는 모바일 앱과 ERP 아이디어를 설계했습니다." },
+      { meta: "2025.05 · 수상", title: "한남대캠퍼스혁신파크 활성화 아이디어 공모전", description: "대전관광공사 협력 대학생 창작 아이디어 경진대회에서 장려상을 수상했습니다." },
+      { meta: "2025.08 · 수상", title: "2025-1학기 학습포트폴리오 공모전", description: "학습 과정과 성과를 체계적으로 구성한 포트폴리오로 장려상을 수상했습니다." },
+    ],
+    documents: ["공모전 기획안", "분석 및 발표 자료", "상장 2건"],
+    evidence: [
+      { src: "/evidence/campus-innovation-award.webp", alt: "한남대캠퍼스혁신파크 활성화 아이디어 공모전 장려상", label: "캠퍼스혁신파크 아이디어 공모전 장려상" },
+      { src: "/evidence/learning-portfolio-award.webp", alt: "2025-1학기 학습포트폴리오 공모전 장려상", label: "학습포트폴리오 공모전 장려상" },
+    ],
+    sourceUrl: "https://app.notion.com/p/22b7bab417ca80e5abd0c277a6fc9b06",
   },
   {
     number: "03",
     title: "Campus Activity",
     body: "HNU 학습튜터링, 재학생 교육 기획 평가단, 시스템운영팀 모니터링단, 고교-대학연계 리빙랩과 학술제에 참여했습니다.",
+    records: [
+      { meta: "2025.03–06 · 완료", title: "2025-1학기 HNU 학습튜터링", description: "학습 목표와 회차별 활동을 설계하고 동료 학습을 지원했습니다." },
+      { meta: "2025.04–06 · 완료", title: "재학생 교육 기획 평가단 6기", description: "5주간 수행일지와 심층인터뷰를 바탕으로 최종보고서와 발표자료를 제작했습니다." },
+      { meta: "2025.06–07 · 완료", title: "시스템운영팀 모니터링단", description: "교내 시스템을 사용 관점에서 점검하고 개선 의견을 정리했습니다." },
+      { meta: "2025.04–10 · 완료", title: "고교–대학 연계 리빙랩", description: "대전 소상공인 디지털 마케팅 동아리 운영에 참여했습니다." },
+      { meta: "2025.04–06 · 수료", title: "튜터 역량강화 프로그램", description: "튜터링 수행 역량을 높이는 교육과정을 이수했습니다." },
+      { meta: "2025.11 · 완료", title: "경영정보학과 학술제", description: "전공 프로젝트 결과를 정리해 학술제에서 공유했습니다." },
+    ],
+    documents: ["튜터 역량강화 프로그램 수료증", "교육 기획 평가단 주차별 수행일지", "교육 기획 평가단 최종보고서", "최종 결과 발표자료"],
+    attachments: [
+      { label: "튜터 역량강화 프로그램 수료증 PDF", href: "/evidence/tutor-program-certificate.pdf" },
+    ],
+    sourceUrl: "https://app.notion.com/p/22b7bab417ca8018b1c7cf9ba17d00ee",
   },
   {
     number: "04",
     title: "External Activity",
     body: "ABC 프로젝트 멘토링을 통해 프로젝트 수행 과정을 함께 설계하고 전달했으며, ETRI 하계 연구연수생 지원 경험을 기록했습니다.",
+    records: [
+      { meta: "2025.04–06 · 수료", title: "ABC 프로젝트 멘토링", description: "프로젝트 목표 설정, 수행 과정 설계, 결과 정리를 멘토링하고 전 과정을 수료했습니다." },
+      { meta: "지원 기록", title: "ETRI 하계 연구연수생", description: "연구 직무와 프로젝트 경험을 연결해 지원 자료를 구성했습니다." },
+    ],
+    documents: ["ABC 프로젝트 멘토링 신청서", "ABC 프로젝트 멘토링 수료증", "ETRI 연구연수생 지원 자료"],
+    sourceUrl: "https://app.notion.com/p/22b7bab417ca8054b256d56e31735d7b",
   },
   {
     number: "05",
     title: "Data Storytelling",
     body: "복잡한 분석을 모델 성능에만 머물게 하지 않고, 의사결정자가 이해하고 활용할 수 있는 질문·시각·이야기로 번역합니다.",
+    records: [
+      { meta: "Question", title: "의사결정에서 출발하는 분석", description: "모델보다 먼저 실제로 답해야 할 질문과 활용 장면을 정의합니다." },
+      { meta: "Evidence", title: "재현 가능한 근거", description: "데이터 전처리, 비교 기준, 해석 과정을 기록해 결과를 검증할 수 있게 합니다." },
+      { meta: "Communication", title: "행동으로 이어지는 전달", description: "핵심 패턴을 시각화하고 비전문가도 이해할 수 있는 언어로 설명합니다." },
+    ],
+    documents: ["분석 보고서", "데이터 시각화", "발표 스토리라인"],
+    sourceUrl: "https://app.notion.com/p/1b47bab417ca80d4a225c2b6a03229cd",
   },
 ];
 
@@ -263,6 +309,8 @@ function ProjectCard({ project, index }: { project: (typeof projects)[number]; i
 }
 
 export default function Home() {
+  const [openExperience, setOpenExperience] = useState<string | null>(null);
+
   return (
     <main className="site-wrapper">
       <section className="hero-section" id="top">
@@ -332,12 +380,75 @@ export default function Home() {
         <div className="experience-list">
           {experiences.map((item, index) => (
             <FadeIn key={item.number} delay={index * 0.1}>
-              <article className="experience-item">
-                <span className="experience-number">{item.number}</span>
-                <div>
-                  <h3>{item.title}</h3>
-                  <p>{item.body}</p>
-                </div>
+              <article className={`experience-item ${openExperience === item.number ? "is-open" : ""}`}>
+                <button
+                  className="experience-trigger"
+                  type="button"
+                  aria-expanded={openExperience === item.number}
+                  aria-controls={`experience-detail-${item.number}`}
+                  onClick={() => setOpenExperience(openExperience === item.number ? null : item.number)}
+                >
+                  <span className="experience-number">{item.number}</span>
+                  <span className="experience-summary">
+                    <span className="experience-name">{item.title}</span>
+                    <span className="experience-body">{item.body}</span>
+                  </span>
+                  <ChevronDown className="experience-chevron" aria-hidden="true" />
+                </button>
+
+                {openExperience === item.number && (
+                  <motion.div
+                    id={`experience-detail-${item.number}`}
+                    className="experience-detail"
+                    initial={{ opacity: 0, y: -12 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.3, ease: fadeEase }}
+                  >
+                    <div className="experience-records">
+                      {item.records.map((record) => (
+                        <div className="experience-record" key={record.title}>
+                          <span>{record.meta}</span>
+                          <h4>{record.title}</h4>
+                          <p>{record.description}</p>
+                        </div>
+                      ))}
+                    </div>
+
+                    <div className="experience-documents">
+                      <span className="experience-detail-label">확인된 작업·증빙 자료</span>
+                      <ul>
+                        {item.documents.map((document) => (
+                          <li key={document}><FileText size={16} /> {document}</li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    {item.attachments && (
+                      <div className="experience-attachments">
+                        {item.attachments.map((attachment) => (
+                          <a key={attachment.href} href={attachment.href} target="_blank" rel="noreferrer">
+                            <FileText size={17} /> {attachment.label} <ArrowUpRight size={15} />
+                          </a>
+                        ))}
+                      </div>
+                    )}
+
+                    {item.evidence && (
+                      <div className="experience-evidence">
+                        {item.evidence.map((evidence) => (
+                          <figure key={evidence.src}>
+                            <img src={evidence.src} alt={evidence.alt} loading="lazy" />
+                            <figcaption>{evidence.label}</figcaption>
+                          </figure>
+                        ))}
+                      </div>
+                    )}
+
+                    <a className="notion-source" href={item.sourceUrl} target="_blank" rel="noreferrer">
+                      Notion 원문 보기 <ArrowUpRight size={16} />
+                    </a>
+                  </motion.div>
+                )}
               </article>
             </FadeIn>
           ))}
