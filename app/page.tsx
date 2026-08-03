@@ -275,7 +275,7 @@ export default function Home() {
 
         <div className="hero-title-clip">
           <FadeIn delay={0.15} y={40}>
-            <h1 className="hero-heading hero-title">Hi, i&apos;m SJ</h1>
+            <h1 className="hero-heading hero-title">Hi, i&apos;m Seong Jae</h1>
           </FadeIn>
         </div>
 

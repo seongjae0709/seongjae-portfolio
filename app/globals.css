@@ -22,7 +22,7 @@ img { display: block; }
 .hero-nav a { transition: opacity .2s; }
 .hero-nav a:hover { opacity: .7; }
 .hero-title-clip { width: 100%; overflow: hidden; margin-top: -5px; position: relative; z-index: 2; }
-.hero-title { width: 100%; white-space: nowrap; text-align: center; font-size: clamp(4rem, 16.6vw, 20rem); font-weight: 900; letter-spacing: -.07em; line-height: .92; text-transform: uppercase; }
+.hero-title { width: 100%; white-space: nowrap; text-align: center; font-size: clamp(3.5rem, 9.3vw, 11rem); font-weight: 900; letter-spacing: .01em; word-spacing: .08em; line-height: .92; text-transform: uppercase; }
 .hero-portrait { position: absolute; z-index: 10; left: 50%; bottom: 0; width: clamp(280px, 34vw, 520px); transform: translateX(-50%); }
 .magnet { width: 100%; will-change: transform; }
 .hero-portrait img { width: 100%; max-height: 74vh; object-fit: contain; object-position: bottom center; filter: drop-shadow(0 30px 25px rgba(0,0,0,.42)); }
@@ -77,7 +77,7 @@ footer a { display: inline-flex; align-items: center; gap: 8px; border-bottom: 1
 @media (max-width: 900px) {
   .hero-nav { padding-inline: 24px; }
   .hero-title-clip { margin-top: 16px; }
-  .hero-title { font-size: 16vw; }
+  .hero-title { font-size: 9.3vw; }
   .hero-bottom-bar { padding-inline: 24px; }
   .hero-portrait { width: clamp(310px, 50vw, 460px); }
   .marquee-row img { width: 330px; height: 215px; }
@@ -91,7 +91,7 @@ footer a { display: inline-flex; align-items: center; gap: 8px; border-bottom: 1
   .hero-section { min-height: 720px; }
   .hero-nav { padding: 22px 18px 0; font-size: .72rem; }
   .hero-title-clip { margin-top: 28px; }
-  .hero-title { font-size: 18vw; letter-spacing: -.055em; }
+  .hero-title { font-size: 9.3vw; letter-spacing: .005em; word-spacing: .04em; }
   .hero-portrait { top: 50%; bottom: auto; width: 280px; transform: translate(-50%, -50%); }
   .hero-portrait img { max-height: 52vh; }
   .hero-bottom-bar { padding: 0 18px 26px; }
