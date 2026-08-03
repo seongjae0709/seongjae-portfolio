@@ -37,7 +37,7 @@ img { display: block; }
 
 .about-section { min-height: 100svh; position: relative; display: grid; place-items: center; padding: 100px 40px; background: var(--dark); overflow: hidden; }
 .about-content { width: min(100%, 820px); position: relative; z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 56px; text-align: center; }
-.section-title, .projects-title { font-size: clamp(3.7rem, 12vw, 10rem); font-weight: 900; letter-spacing: -.06em; line-height: .9; text-align: center; text-transform: uppercase; }
+.section-title, .projects-title { font-size: clamp(2.8rem, 8.8vw, 9rem); font-weight: 900; letter-spacing: .025em; line-height: .9; text-align: center; text-transform: uppercase; }
 .animated-text { max-width: 660px; color: var(--silver); font-size: clamp(1rem, 2vw, 1.35rem); font-weight: 500; line-height: 1.72; }
 .about-object { position: absolute; z-index: 2; pointer-events: none; }
 .about-object img { width: 100%; filter: drop-shadow(0 28px 36px rgba(0,0,0,.38)); }
@@ -47,7 +47,7 @@ img { display: block; }
 .object-right { width: clamp(130px, 16vw, 220px); bottom: 8%; right: 10%; }
 
 .experience-section { position: relative; z-index: 5; padding: 120px 40px 170px; color: var(--ink); background: var(--white); border-radius: 60px 60px 0 0; }
-.experience-title { margin-bottom: 100px; color: var(--ink); font-size: clamp(3.7rem, 12vw, 10rem); font-weight: 900; letter-spacing: -.065em; line-height: .9; text-align: center; text-transform: uppercase; }
+.experience-title { margin-bottom: 100px; color: var(--ink); font-size: clamp(2.8rem, 8.8vw, 9rem); font-weight: 900; letter-spacing: .025em; line-height: .9; text-align: center; text-transform: uppercase; }
 .experience-list { width: min(100%, 1100px); margin-inline: auto; border-top: 1px solid rgba(12,12,12,.15); }
 .experience-item { display: grid; grid-template-columns: minmax(190px, .8fr) 2.2fr; align-items: center; gap: 42px; padding: 44px 0; border-bottom: 1px solid rgba(12,12,12,.15); }
 .experience-number { color: var(--ink); font-size: clamp(3.6rem, 9vw, 8.7rem); font-weight: 900; letter-spacing: -.08em; line-height: .78; }
@@ -101,6 +101,7 @@ footer a { display: inline-flex; align-items: center; gap: 8px; border-bottom: 1
   .marquee-row img { width: 260px; height: 170px; border-radius: 12px; }
   .about-section { min-height: 760px; padding: 90px 20px; }
   .about-content { gap: 42px; }
+  .section-title, .experience-title, .projects-title { font-size: clamp(2.1rem, 9vw, 3.2rem); letter-spacing: .02em; }
   .animated-text { max-width: 82vw; line-height: 1.62; }
   .object-moon { left: -5%; }
   .object-left { left: 1%; bottom: 3%; }
