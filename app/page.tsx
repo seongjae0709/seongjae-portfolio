@@ -9,6 +9,8 @@ import {
 } from "framer-motion";
 import { ArrowUpRight, ChevronDown, FileText, Sparkles } from "lucide-react";
 
+const siteBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 const galleryImages = [
   "https://motionsites.ai/assets/hero-space-voyage-preview-eECLH3Yc.gif",
   "https://motionsites.ai/assets/hero-codenest-preview-Cgppc2qV.gif",
@@ -59,8 +61,8 @@ const experiences = [
     ],
     documents: ["공모전 기획안", "분석 및 발표 자료", "상장 2건"],
     evidence: [
-      { src: "/evidence/campus-innovation-award.webp", alt: "한남대캠퍼스혁신파크 활성화 아이디어 공모전 장려상", label: "캠퍼스혁신파크 아이디어 공모전 장려상" },
-      { src: "/evidence/learning-portfolio-award.webp", alt: "2025-1학기 학습포트폴리오 공모전 장려상", label: "학습포트폴리오 공모전 장려상" },
+      { src: `${siteBasePath}/evidence/campus-innovation-award.webp`, alt: "한남대캠퍼스혁신파크 활성화 아이디어 공모전 장려상", label: "캠퍼스혁신파크 아이디어 공모전 장려상" },
+      { src: `${siteBasePath}/evidence/learning-portfolio-award.webp`, alt: "2025-1학기 학습포트폴리오 공모전 장려상", label: "학습포트폴리오 공모전 장려상" },
     ],
     sourceUrl: "https://app.notion.com/p/22b7bab417ca80e5abd0c277a6fc9b06",
   },
@@ -78,7 +80,7 @@ const experiences = [
     ],
     documents: ["튜터 역량강화 프로그램 수료증", "교육 기획 평가단 주차별 수행일지", "교육 기획 평가단 최종보고서", "최종 결과 발표자료"],
     attachments: [
-      { label: "튜터 역량강화 프로그램 수료증 PDF", href: "/evidence/tutor-program-certificate.pdf" },
+      { label: "튜터 역량강화 프로그램 수료증 PDF", href: `${siteBasePath}/evidence/tutor-program-certificate.pdf` },
     ],
     sourceUrl: "https://app.notion.com/p/22b7bab417ca8018b1c7cf9ba17d00ee",
   },
@@ -330,7 +332,7 @@ export default function Home() {
         <FadeIn className="hero-portrait" delay={0.6} y={30}>
           <Magnet>
             <img
-              src="/profile-character.png"
+              src={`${siteBasePath}/profile-character.png`}
               alt="이성재의 3D 캐릭터 프로필"
             />
           </Magnet>
